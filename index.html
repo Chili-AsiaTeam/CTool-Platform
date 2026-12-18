@@ -173,15 +173,33 @@
                    <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
                </div>
            </div>
+		   
+		   <div class="card" id="aem_path" data-module="ai">
+		       <div class="card-header">
+		           <div class="card-icon">
+		              <svg width="22" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+		                <!-- 快速闪电主体 -->
+		                <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"></path>
+		              </svg>
+		           </div>
+		           <span class="card-badge">Chili tool</span>
+		       </div>
+		       <div class="card-body">
+		           <h3 id="ai-title">AEM-quick-path</h3>
+		           <p id="ai-desc">This extension allows users to quickly navigate to the required AEM folders when creating templates in Chili.</p>
+		       </div>
+		       <div class="card-footer">
+		           <span>use the tool</span>
+		           <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+		       </div>
+		   </div>
 
 
-           <div class="card" data-module="inDev" id="card-devops">
+           <!-- <div class="card" data-module="inDev" id="card-devops">
                <div class="card-header">
                    <div class="card-icon">
            			<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-           			  <!-- 表盘外圈 -->
            			  <circle cx="12" cy="12" r="10"></circle>
-           			  <!-- 指在 12 点和 3 点之间的指针（等待状态） -->
            			  <polyline points="12 6 12 12 16 14"></polyline>
            			</svg>
                    </div>
@@ -189,13 +207,8 @@
                </div>
                <div class="card-body">
                    <h3 id="devops-title" class="more_tool_wait">More tools are </br> in development.</h3>
-                   <!-- <p id="devops-desc">支持一键流水线构建、K8s 容器编排与无缝热更新体验。</p> -->
                </div>
-              <!-- <div class="card-footer">
-                   <span>进入模块</span>
-                   <svg class="arrow-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
-               </div> -->
-           </div>
+           </div> -->
 
         </div>
     </main>
@@ -268,6 +281,11 @@
         document.getElementById('outlook').addEventListener('click', function() {
 		    // window.location.href = './GraFx Json Merger.html';
 			window.open('https://confluence.uhub.biz/spaces/VYRSHACHILIASIA/pages/965604810/%E5%9C%A8Outlook%E4%B8%8A%E5%8F%91%E9%80%81html%E6%A0%B7%E5%BC%8F%E5%86%85%E5%AE%B9', '_blank');
+		});
+		
+		document.getElementById('aem_path').addEventListener('click', function() {
+		    // window.location.href = './GraFx Json Merger.html';
+			window.open('https://github.com/Chili-AsiaTeam/aem-quick-path/releases/tag/v1.0.0', '_blank');
 		});
         		
 		
